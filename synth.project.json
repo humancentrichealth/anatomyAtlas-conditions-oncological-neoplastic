@@ -1,0 +1,9 @@
+{
+  "schema": "synth.project/v1",
+  "name": "anatomyAtlas-conditions-oncological-neoplastic",
+  "domain": "anatomy",
+  "fiction": false,
+  "quality_profile": "exhibit",
+  "entry_source": "source/conditions_oncological_neoplastic.vibe",
+  "manifest": "manifest.q42.yaml"
+}
